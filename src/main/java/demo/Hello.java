@@ -21,4 +21,15 @@ public class Hello {
         }
         System.out.println(result + " " + Counter);
     }
+
+    static int lengthOrZero(String s) {
+        if (s == null) {
+            return s.length();
+        }
+        return 0;
+    }
+
+    static boolean isHello(String s) {
+        return s == "hello";
+    }
 }
