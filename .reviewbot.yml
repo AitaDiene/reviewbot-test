@@ -1,0 +1,4 @@
+tools:
+  javadoc: false
+ignore:
+  - src/main/java/demo/Hello.java
